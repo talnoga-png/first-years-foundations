@@ -49,15 +49,25 @@
 {{NAV}}
 
 <!-- Hero -->
-<section class="hero">
-  <div class="container">
-    <h1>Gentle baby development guides for the first year</h1>
-    <p class="hero-sub"><span class="hero-sub-short">Calm, stage-by-stage guidance for your baby's first year, without milestone pressure or medical jargon.</span><span class="hero-sub-long">A calm, what-to-do-now companion for your baby's first year — written by a Feldenkrais-certified practitioner. Clear, stage-by-stage support for new and expecting parents, without milestone pressure or medical jargon.</span></p>
-    <div class="hero-actions">
-      <a href="#guides" class="btn btn--primary">Find your baby's guide</a>
-      <a href="/free.html" class="btn btn--outline">Get the free guide</a>
+<section class="hero hero--home">
+  <div class="container-wide hero-grid">
+    <div class="hero-copy">
+      <h1>Gentle baby development guides for the first year</h1>
+      <p class="hero-sub"><span class="hero-sub-short">Calm, stage-by-stage guidance for your baby's first year, without milestone pressure or medical jargon.</span><span class="hero-sub-long">A calm, what-to-do-now companion for your baby's first year — written by a Feldenkrais-certified practitioner. Clear, stage-by-stage support for new and expecting parents, without milestone pressure or medical jargon.</span></p>
+      <h2 class="age-q" id="age-q">How old is your baby?</h2>
+      <ul class="age-picker" aria-labelledby="age-q">
+        <li><a href="/0-3-months.html"><span class="age-num">0–3</span> months<small>Newborn &amp; expecting</small></a></li>
+        <li><a href="/3-6-months.html"><span class="age-num">3–6</span> months<small>Rolling &amp; reaching</small></a></li>
+        <li><a href="/6-9-months.html"><span class="age-num">6–9</span> months<small>Crawling &amp; sitting</small></a></li>
+        <li><a href="/9-12-months.html"><span class="age-num">9–12</span> months<small>Cruising &amp; first steps</small></a></li>
+      </ul>
+      <p class="hero-credential"><a href="/free.html">Not sure yet? Start with the free guide →</a></p>
     </div>
-    <p class="hero-credential">Created by movement experts · <a href="/about.html">About the author →</a></p>
+    <div class="hero-covers">
+      <img src="/images/guides/guide-6-9-cover.webp" alt="" width="909" height="1287" class="cover cover--back" fetchpriority="low">
+      <img src="/images/guides/guide-3-6-cover.webp" alt="" width="909" height="1287" class="cover cover--mid" fetchpriority="low">
+      <img src="/images/guides/guide-0-3-cover.webp" alt="Cover of the 0–3 Month Developmental Guide: an illustration of a parent holding a newborn" width="909" height="1287" class="cover cover--front">
+    </div>
   </div>
 </section>
 
@@ -72,52 +82,67 @@
 </div>
 
 <!-- Age guide cards -->
-<section id="guides">
-  <div class="container">
+<section id="guides" class="year">
+  <div class="container-wide">
     <h2>Find your baby's stage</h2>
-    <p style="color:var(--text-muted);max-width:560px">Each guide is written specifically for one stage of development – not a generic overview, but a focused, practical companion for exactly where your baby is right now.</p>
-    <div class="guides-grid reveal-stagger">
+    <p class="section-intro">Each guide is written specifically for one stage of development — not a generic overview, but a focused, practical companion for exactly where your baby is right now.</p>
+    <ol class="year-line">
+      <li class="stage">
+        <a href="/0-3-months.html" class="stage-link">
+          <img src="/images/guides/guide-0-3-cover.webp" alt="" width="909" height="1287" loading="lazy" class="stage-cover">
+          <span class="stage-age">0–3 months</span>
+          <h3>The Fourth Trimester</h3>
+          <p>Nervous system foundations, gentle tummy time, head and neck movement, and creating a calm environment from day one.</p>
+          <span class="stage-foot"><span class="price">$23.99</span><span class="stage-more">Learn more →</span></span>
+        </a>
+      </li>
+      <li class="stage">
+        <a href="/3-6-months.html" class="stage-link">
+          <img src="/images/guides/guide-3-6-cover.webp" alt="" width="909" height="1287" loading="lazy" class="stage-cover">
+          <span class="stage-age">3–6 months</span>
+          <h3>Rolling &amp; Reaching</h3>
+          <p>Supporting rolling without forcing it, helping your baby find their hands and feet, and what to do when they resist floor time.</p>
+          <span class="stage-foot"><span class="price">$23.99</span><span class="stage-more">Learn more →</span></span>
+        </a>
+      </li>
+      <li class="stage">
+        <a href="/6-9-months.html" class="stage-link">
+          <img src="/images/guides/guide-6-9-cover.webp" alt="" width="909" height="1287" loading="lazy" class="stage-cover">
+          <span class="stage-age">6–9 months</span>
+          <h3>Crawling &amp; Sitting</h3>
+          <p>Crawling readiness, the sitting question, pincer grasp development, and setting up your home for this mobile stage.</p>
+          <span class="stage-foot"><span class="price">$23.99</span><span class="stage-more">Learn more →</span></span>
+        </a>
+      </li>
+      <li class="stage">
+        <a href="/9-12-months.html" class="stage-link">
+          <img src="/images/guides/guide-9-12-cover.webp" alt="" width="909" height="1287" loading="lazy" class="stage-cover">
+          <span class="stage-age">9–12 months</span>
+          <h3>Cruising &amp; First Steps</h3>
+          <p>Pulling to stand, first steps readiness, early communication milestones, and when to seek professional evaluation.</p>
+          <span class="stage-foot"><span class="price">$23.99</span><span class="stage-more">Learn more →</span></span>
+        </a>
+      </li>
+    </ol>
+    <a href="/bundle.html" class="year-bundle">
+      <span class="year-bundle-text"><strong>The whole first year</strong> All four guides, newborn to first steps · <span class="year-bundle-price">$49.99</span> <s>$95.96</s></span>
+      <span class="year-bundle-more">See the bundle →</span>
+    </a>
+  </div>
+</section>
 
-      <div class="guide-card">
-        <span class="guide-card-age">0–3 Months</span>
-        <h3>The Fourth Trimester</h3>
-        <p>Nervous system foundations, gentle tummy time, head and neck movement, and creating a calm environment from day one.</p>
-        <p class="price">$23.99</p>
-        <a href="/0-3-months.html" class="guide-card-link">Learn more →</a>
-      </div>
-
-      <div class="guide-card">
-        <span class="guide-card-age">3–6 Months</span>
-        <h3>Rolling & Reaching</h3>
-        <p>Supporting rolling without forcing it, helping your baby find their hands and feet, and what to do when they resist floor time.</p>
-        <p class="price">$23.99</p>
-        <a href="/3-6-months.html" class="guide-card-link">Learn more →</a>
-      </div>
-
-      <div class="guide-card">
-        <span class="guide-card-age">6–9 Months</span>
-        <h3>Crawling & Sitting</h3>
-        <p>Crawling readiness, the sitting question, pincer grasp development, and setting up your home for this mobile stage.</p>
-        <p class="price">$23.99</p>
-        <a href="/6-9-months.html" class="guide-card-link">Learn more →</a>
-      </div>
-
-      <div class="guide-card">
-        <span class="guide-card-age">9–12 Months</span>
-        <h3>Cruising & First Steps</h3>
-        <p>Pulling to stand, first steps readiness, early communication milestones, and when to seek professional evaluation.</p>
-        <p class="price">$23.99</p>
-        <a href="/9-12-months.html" class="guide-card-link">Learn more →</a>
-      </div>
-
+<!-- Look inside -->
+<section class="inside">
+  <div class="container-wide inside-grid">
+    <div class="inside-copy">
+      <h2>What's inside a guide</h2>
+      <p>Every guide is a printable PDF built around short, illustrated protocols. Each one starts with a picture of the setup and an at-a-glance box (best timing, your job, what success looks like), then walks you through what to do, what your baby is building, and a Parent Corner note for the harder days.</p>
+      <p class="inside-note">Sample pages from the 3–6 and 9–12 month guides.</p>
     </div>
-
-    <!-- Bundle banner -->
-    <div class="bundle-banner reveal">
-      <h3>The First Year Bundle</h3>
-      <p>All four guides in one purchase, from newborn to first steps. $49.99 instead of $95.96 for the four separately.</p>
-      <a href="/bundle.html" class="btn">See the bundle</a>
-    </div>
+    <figure class="inside-pages">
+      <img src="/images/guides/guide-3-6-inside.webp" alt="Sample page from the 3–6 Month Guide: Protocol 4, Advanced Back-Lying, with an illustration, an at-a-glance box, setup steps and a Parent Corner note" width="909" height="1287" loading="lazy" class="page page--a">
+      <img src="/images/guides/guide-9-12-inside.webp" alt="Sample protocol page from the 9–12 Month Guide with an illustration and step-by-step instructions" width="909" height="1287" loading="lazy" class="page page--b">
+    </figure>
   </div>
 </section>
 
